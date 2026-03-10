@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- TOP BAR ---------- */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.top-bar h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #333;
+}
+
+.back-btn {
+    background: #f1f1f1;
+    border: none;
+    color: black;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.back-btn:hover {
+    background: #e0e0e0;
+}
+
+/* ---------- FILTER BUTTONS ---------- */
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.filter-btn {
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    background: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    color: #555;
+}
+
+.filter-btn:hover {
+    background: #f5f5f5;
+}
+
+.filter-btn.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    border-color: transparent;
+}
+
+/* ---------- TABLE ---------- */
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.history-table thead {
+    background: #f8f9fa;
+}
+
+.history-table th {
+    text-align: left;
+    padding: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #555;
+    border-bottom: 1px solid #eee;
+}
+
+.history-table td {
+    padding: 12px;
+    font-size: 13px;
+    color: #444;
+    border-bottom: 1px solid #eee;
+    vertical-align: middle;
+}
+
+.history-table tr:hover {
+    background: #f9fafb;
+}
+
+/* ---------- URL COLUMN (FIXED WIDTH) ---------- */
+.history-table th:nth-child(3),
+.history-table td:nth-child(3) {
+    max-width: 260px;        /* 👈 FIXED WIDTH */
+    width: 260px;
+}
+
+.url-link {
+    display: block;
+    max-width: 260px;
+    white-space: nowrap;     /* 👈 single line */
+    overflow: hidden;        /* 👈 hide extra text */
+    text-overflow: ellipsis; /* 👈 ... */
+    color: #667eea;
+    text-decoration: none;
+}
+
+.url-link:hover {
+    text-decoration: underline;
+}
+
+
+/* ---------- TIME COLUMN ---------- */
+.history-table td:last-child {
+    font-weight: 600;
+    color: #333;
+    white-space: nowrap;
+}
+
+/* ---------- EMPTY / LOADING ---------- */
+.history-table td[colspan] {
+    text-align: center;
+    font-size: 13px;
+    color: #777;
+    padding: 20px;
+}

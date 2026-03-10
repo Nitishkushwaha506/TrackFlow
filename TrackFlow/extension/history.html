@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>TrackFlow | History</title>
+    <link rel="stylesheet" href="history.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="top-bar">
+        <h2>Tracking History</h2>
+        <a href="popup.html" class="back-btn">← Back</a>
+    </div>
+
+    <div class="filters">
+        <button class="filter-btn active" data-type="today">Today</button>
+        <button class="filter-btn" data-type="yesterday">Yesterday</button>
+        <button class="filter-btn" data-type="7days">Last 7 Days</button>
+    </div>
+
+    <table class="history-table">
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Page Title</th>
+                <th>Page URL</th>
+                <th>Time Spent</th>
+            </tr>
+        </thead>
+        <tbody id="historyTableBody"></tbody>
+    </table>
+</div>
+
+<script src="history.js"></script>
+</body>
+</html>
